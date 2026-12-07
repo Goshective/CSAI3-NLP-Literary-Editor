@@ -1,0 +1,42 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+.ssh/
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.pub
+id_rsa*
+id_ed25519*
+credentials.json
+client_secret*.json
+
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Datasets, run outputs, and model weights
+data/
+datasets/
+artifacts/
+checkpoints/
+runs/
+logs/
+*.parquet
+*.arrow
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.bin

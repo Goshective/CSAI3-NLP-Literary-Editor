@@ -40,3 +40,7 @@ logs/
 *.gguf
 *.onnx
 *.bin
+
+# Draft stage notebooks kept locally; the portable Colab pretraining notebook lives in /colab/
+/notebooks/0[2-9]_*.ipynb
+/notebooks/1[0-2]_*.ipynb

@@ -97,7 +97,7 @@ Do not keep a persistent GPU allocation idle for editing. Use VS Code on the log
 5. On Aphroditi, fetch and fast-forward the intended branch after preserving any uncommitted code in the local commit. Keep the cluster working tree clean before starting a new job.
 6. Confirm the cluster commit hash matches the pushed commit.
 
-The cluster checkout had previously been on codex/pretrain-scratch-a100 with the first trainer files staged and later experiment files untracked. Those source files have now been copied locally; after the local commit is pushed, reconcile the cluster checkout to the pushed branch and verify it is clean. Do not reset or clean data/ paths.
+The cluster checkout was reconciled after pushing commit f429a06. Both local main and the Aphroditi main branch matched origin/main at that commit, and the cluster working tree was clean. The staged data, model cache, checkpoints, and run results remain in ignored data/ paths. Do not reset or clean data/ paths during future syncs.
 
 ## Next implementation plan: Midtrain / continued pretraining
 
